@@ -433,7 +433,7 @@
     </div>
 
     <!-- JS -->
-    <script src="/frontend/js/app.js?v=1.1"></script>
+    <script src="/frontend/js/app.js"></script>
 
 </body>
 </html>

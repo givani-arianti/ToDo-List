@@ -630,6 +630,18 @@ body {
     font-size: 0.9rem;
     color: #475569;
 }
+.input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+.input-wrapper i {
+    position: absolute;
+    left: 15px;
+    color: #94a3b8;
+    z-index: 5;
+    pointer-events: none;
+}
 .input-wrapper input {
     width: 100%;
     padding: 14px 15px 14px 45px;
